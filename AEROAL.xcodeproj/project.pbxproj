@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 90;
 	objects = {
 
 /* Begin PBXContainerItemProxy section */
@@ -24,9 +24,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		59486D162ED1BFEB005BC22D /* AEROAL APP.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "AEROAL APP.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		59486D232ED1BFED005BC22D /* AEROAL APPTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "AEROAL APPTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		59486D2D2ED1BFED005BC22D /* AEROAL APPUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "AEROAL APPUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		59486D162ED1BFEB005BC22D /* AEROAL.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AEROAL.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		59486D232ED1BFED005BC22D /* AEROALTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AEROALTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		59486D2D2ED1BFED005BC22D /* AEROALUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AEROALUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -50,24 +50,18 @@
 /* Begin PBXFrameworksBuildPhase section */
 		59486D132ED1BFEB005BC22D /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		59486D202ED1BFED005BC22D /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		59486D2A2ED1BFED005BC22D /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
@@ -85,9 +79,9 @@
 		59486D172ED1BFEB005BC22D /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				59486D162ED1BFEB005BC22D /* AEROAL APP.app */,
-				59486D232ED1BFED005BC22D /* AEROAL APPTests.xctest */,
-				59486D2D2ED1BFED005BC22D /* AEROAL APPUITests.xctest */,
+				59486D162ED1BFEB005BC22D /* AEROAL.app */,
+				59486D232ED1BFED005BC22D /* AEROALTests.xctest */,
+				59486D2D2ED1BFED005BC22D /* AEROALUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,9 +89,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		59486D152ED1BFEB005BC22D /* AEROAL APP */ = {
+		59486D152ED1BFEB005BC22D /* AEROAL */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 59486D372ED1BFED005BC22D /* Build configuration list for PBXNativeTarget "AEROAL APP" */;
+			buildConfigurationList = 59486D372ED1BFED005BC22D /* Build configuration list for PBXNativeTarget "AEROAL" */;
 			buildPhases = (
 				59486D122ED1BFEB005BC22D /* Sources */,
 				59486D132ED1BFEB005BC22D /* Frameworks */,
@@ -105,21 +99,17 @@
 			);
 			buildRules = (
 			);
-			dependencies = (
-			);
 			fileSystemSynchronizedGroups = (
 				59486D182ED1BFEB005BC22D /* AEROAL APP */,
 			);
-			name = "AEROAL APP";
-			packageProductDependencies = (
-			);
+			name = AEROAL;
 			productName = "AEROAL APP";
-			productReference = 59486D162ED1BFEB005BC22D /* AEROAL APP.app */;
+			productReference = 59486D162ED1BFEB005BC22D /* AEROAL.app */;
 			productType = "com.apple.product-type.application";
 		};
-		59486D222ED1BFED005BC22D /* AEROAL APPTests */ = {
+		59486D222ED1BFED005BC22D /* AEROALTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 59486D3A2ED1BFED005BC22D /* Build configuration list for PBXNativeTarget "AEROAL APPTests" */;
+			buildConfigurationList = 59486D3A2ED1BFED005BC22D /* Build configuration list for PBXNativeTarget "AEROALTests" */;
 			buildPhases = (
 				59486D1F2ED1BFED005BC22D /* Sources */,
 				59486D202ED1BFED005BC22D /* Frameworks */,
@@ -133,16 +123,14 @@
 			fileSystemSynchronizedGroups = (
 				59486D262ED1BFED005BC22D /* AEROAL APPTests */,
 			);
-			name = "AEROAL APPTests";
-			packageProductDependencies = (
-			);
+			name = AEROALTests;
 			productName = "AEROAL APPTests";
-			productReference = 59486D232ED1BFED005BC22D /* AEROAL APPTests.xctest */;
+			productReference = 59486D232ED1BFED005BC22D /* AEROALTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		59486D2C2ED1BFED005BC22D /* AEROAL APPUITests */ = {
+		59486D2C2ED1BFED005BC22D /* AEROALUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 59486D3D2ED1BFED005BC22D /* Build configuration list for PBXNativeTarget "AEROAL APPUITests" */;
+			buildConfigurationList = 59486D3D2ED1BFED005BC22D /* Build configuration list for PBXNativeTarget "AEROALUITests" */;
 			buildPhases = (
 				59486D292ED1BFED005BC22D /* Sources */,
 				59486D2A2ED1BFED005BC22D /* Frameworks */,
@@ -156,11 +144,9 @@
 			fileSystemSynchronizedGroups = (
 				59486D302ED1BFED005BC22D /* AEROAL APPUITests */,
 			);
-			name = "AEROAL APPUITests";
-			packageProductDependencies = (
-			);
+			name = AEROALUITests;
 			productName = "AEROAL APPUITests";
-			productReference = 59486D2D2ED1BFED005BC22D /* AEROAL APPUITests.xctest */;
+			productReference = 59486D2D2ED1BFED005BC22D /* AEROALUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -186,7 +172,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 59486D112ED1BFEB005BC22D /* Build configuration list for PBXProject "AEROAL APP" */;
+			buildConfigurationList = 59486D112ED1BFEB005BC22D /* Build configuration list for PBXProject "AEROAL" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -195,14 +181,14 @@
 			);
 			mainGroup = 59486D0D2ED1BFEB005BC22D;
 			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
+			preferredProjectObjectVersion = 90;
 			productRefGroup = 59486D172ED1BFEB005BC22D /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				59486D152ED1BFEB005BC22D /* AEROAL APP */,
-				59486D222ED1BFED005BC22D /* AEROAL APPTests */,
-				59486D2C2ED1BFED005BC22D /* AEROAL APPUITests */,
+				59486D152ED1BFEB005BC22D /* AEROAL */,
+				59486D222ED1BFED005BC22D /* AEROALTests */,
+				59486D2C2ED1BFED005BC22D /* AEROALUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -210,66 +196,54 @@
 /* Begin PBXResourcesBuildPhase section */
 		59486D142ED1BFEB005BC22D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		59486D212ED1BFED005BC22D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		59486D2B2ED1BFED005BC22D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		59486D122ED1BFEB005BC22D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		59486D1F2ED1BFED005BC22D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 		59486D292ED1BFED005BC22D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
 			files = (
 			);
-			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
 		59486D252ED1BFED005BC22D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 59486D152ED1BFEB005BC22D /* AEROAL APP */;
+			target = 59486D152ED1BFEB005BC22D /* AEROAL */;
 			targetProxy = 59486D242ED1BFED005BC22D /* PBXContainerItemProxy */;
 		};
 		59486D2F2ED1BFED005BC22D /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 59486D152ED1BFEB005BC22D /* AEROAL APP */;
+			target = 59486D152ED1BFEB005BC22D /* AEROAL */;
 			targetProxy = 59486D2E2ED1BFED005BC22D /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		59486D352ED1BFED005BC22D /* Debug */ = {
+		59486D352ED1BFED005BC22D /* Debug configuration for PBXProject "AEROAL" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -331,7 +305,7 @@
 			};
 			name = Debug;
 		};
-		59486D362ED1BFED005BC22D /* Release */ = {
+		59486D362ED1BFED005BC22D /* Release configuration for PBXProject "AEROAL" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -385,7 +359,7 @@
 			};
 			name = Release;
 		};
-		59486D382ED1BFED005BC22D /* Debug */ = {
+		59486D382ED1BFED005BC22D /* Debug configuration for PBXNativeTarget "AEROAL" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -408,10 +382,10 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "AEROAL.AEROAL-APP";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -425,11 +399,11 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				XROS_DEPLOYMENT_TARGET = 26.1;
+				XROS_DEPLOYMENT_TARGET = 26.0;
 			};
 			name = Debug;
 		};
-		59486D392ED1BFED005BC22D /* Release */ = {
+		59486D392ED1BFED005BC22D /* Release configuration for PBXNativeTarget "AEROAL" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -452,10 +426,10 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 26.1;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "AEROAL.AEROAL-APP";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -469,11 +443,11 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				XROS_DEPLOYMENT_TARGET = 26.1;
+				XROS_DEPLOYMENT_TARGET = 26.0;
 			};
 			name = Release;
 		};
-		59486D3B2ED1BFED005BC22D /* Debug */ = {
+		59486D3B2ED1BFED005BC22D /* Debug configuration for PBXNativeTarget "AEROALTests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -494,12 +468,12 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AEROAL APP.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AEROAL APP";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AEROAL.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AEROAL";
 				XROS_DEPLOYMENT_TARGET = 26.1;
 			};
 			name = Debug;
 		};
-		59486D3C2ED1BFED005BC22D /* Release */ = {
+		59486D3C2ED1BFED005BC22D /* Release configuration for PBXNativeTarget "AEROALTests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -520,57 +494,61 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AEROAL APP.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AEROAL APP";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AEROAL.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AEROAL";
 				XROS_DEPLOYMENT_TARGET = 26.1;
 			};
 			name = Release;
 		};
-		59486D3E2ED1BFED005BC22D /* Debug */ = {
+		59486D3E2ED1BFED005BC22D /* Debug configuration for PBXNativeTarget "AEROALUITests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 629G5VV2Z6;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.3;
 				MACOSX_DEPLOYMENT_TARGET = 26.1;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "AEROAL.AEROAL-APPUITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx watchos watchsimulator xros xrsimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2,4,7";
 				TEST_TARGET_NAME = "AEROAL APP";
+				WATCHOS_DEPLOYMENT_TARGET = 26.1;
 				XROS_DEPLOYMENT_TARGET = 26.1;
 			};
 			name = Debug;
 		};
-		59486D3F2ED1BFED005BC22D /* Release */ = {
+		59486D3F2ED1BFED005BC22D /* Release configuration for PBXNativeTarget "AEROALUITests" */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 629G5VV2Z6;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.3;
 				MACOSX_DEPLOYMENT_TARGET = 26.1;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = "AEROAL.AEROAL-APPUITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx watchos watchsimulator xros xrsimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2,4,7";
 				TEST_TARGET_NAME = "AEROAL APP";
+				WATCHOS_DEPLOYMENT_TARGET = 26.1;
 				XROS_DEPLOYMENT_TARGET = 26.1;
 			};
 			name = Release;
@@ -578,40 +556,36 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		59486D112ED1BFEB005BC22D /* Build configuration list for PBXProject "AEROAL APP" */ = {
+		59486D112ED1BFEB005BC22D /* Build configuration list for PBXProject "AEROAL" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				59486D352ED1BFED005BC22D /* Debug */,
-				59486D362ED1BFED005BC22D /* Release */,
+				59486D352ED1BFED005BC22D /* Debug configuration for PBXProject "AEROAL" */,
+				59486D362ED1BFED005BC22D /* Release configuration for PBXProject "AEROAL" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		59486D372ED1BFED005BC22D /* Build configuration list for PBXNativeTarget "AEROAL APP" */ = {
+		59486D372ED1BFED005BC22D /* Build configuration list for PBXNativeTarget "AEROAL" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				59486D382ED1BFED005BC22D /* Debug */,
-				59486D392ED1BFED005BC22D /* Release */,
+				59486D382ED1BFED005BC22D /* Debug configuration for PBXNativeTarget "AEROAL" */,
+				59486D392ED1BFED005BC22D /* Release configuration for PBXNativeTarget "AEROAL" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		59486D3A2ED1BFED005BC22D /* Build configuration list for PBXNativeTarget "AEROAL APPTests" */ = {
+		59486D3A2ED1BFED005BC22D /* Build configuration list for PBXNativeTarget "AEROALTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				59486D3B2ED1BFED005BC22D /* Debug */,
-				59486D3C2ED1BFED005BC22D /* Release */,
+				59486D3B2ED1BFED005BC22D /* Debug configuration for PBXNativeTarget "AEROALTests" */,
+				59486D3C2ED1BFED005BC22D /* Release configuration for PBXNativeTarget "AEROALTests" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		59486D3D2ED1BFED005BC22D /* Build configuration list for PBXNativeTarget "AEROAL APPUITests" */ = {
+		59486D3D2ED1BFED005BC22D /* Build configuration list for PBXNativeTarget "AEROALUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				59486D3E2ED1BFED005BC22D /* Debug */,
-				59486D3F2ED1BFED005BC22D /* Release */,
+				59486D3E2ED1BFED005BC22D /* Debug configuration for PBXNativeTarget "AEROALUITests" */,
+				59486D3F2ED1BFED005BC22D /* Release configuration for PBXNativeTarget "AEROALUITests" */,
 			);
-			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */

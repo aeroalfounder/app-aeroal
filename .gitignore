@@ -1,0 +1,23 @@
+.DS_Store
+
+# Xcode user-specific files
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Xcode and SwiftPM build artifacts
+DerivedData/
+.build/
+build/
+
+# Debugger and local IDE state
+*.xcbkptlist
+
+# Local secrets and environment files
+.env
+.env.*
+*.p8
+*.p12
+*.mobileprovision
+GoogleService-Info.plist
+firebase.json

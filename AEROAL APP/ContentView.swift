@@ -1,24 +1,33 @@
-//
-//  ContentView.swift
-//  AEROAL APP
-//
-//  Created by Арсений Лухтан on 22.11.25.
-//
-
 import SwiftUI
 
 struct ContentView: View {
+    @EnvironmentObject private var session: UserSession
+
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        Group {
+            if session.isAuthenticated {
+                HomeView()
+            } else if session.isRestoringSession {
+                ZStack {
+                    LinearGradient(
+                        colors: [Color.accentColor.opacity(0.25), Color.black.opacity(0.08)],
+                        startPoint: .topLeading,
+                        endPoint: .bottomTrailing
+                    )
+                    .ignoresSafeArea()
+
+                    ProgressView("Restoring session...")
+                }
+            } else {
+                LoginView()
+            }
         }
-        .padding()
     }
 }
 
-#Preview {
-    ContentView()
+struct ContentView_Previews: PreviewProvider {
+    static var previews: some View {
+        ContentView()
+            .environmentObject(UserSession.shared)
+    }
 }
